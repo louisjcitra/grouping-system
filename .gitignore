@@ -1,0 +1,7 @@
+# Mengabaikan konfigurasi spesifik dari Text Editor / IDE
+.vscode/
+.idea/
+
+# Mengabaikan file sampah/cache dari Sistem Operasi
+.DS_Store
+Thumbs.db
